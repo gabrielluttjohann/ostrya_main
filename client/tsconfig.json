@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "es6", // Define o target ECMAScript (ES6)
+    "lib": ["dom", "dom.iterable", "esnext"], // Define as bibliotecas padrão
+    "allowJs": true, // Permite usar arquivos JS
+    "skipLibCheck": true, // Ignora checagem de tipos em arquivos de definição
+    "esModuleInterop": true, // Habilita interoperabilidade com ES Modules
+    "allowSyntheticDefaultImports": true, // Permite a importação padrão em ES Modules
+    "strict": true, // Ativa verificação rigorosa
+    "forceConsistentCasingInFileNames": true, // Força consistência no uso de nomes de arquivos
+    "module": "esnext", // Usa o sistema de módulo ESNext
+    "moduleResolution": "node", // Resolve módulos como o Node.js
+    "resolveJsonModule": true, // Permite importar arquivos JSON
+    "isolatedModules": true, // Ativa verificação de isolamento de módulos
+    "noEmit": true, // Não emite arquivos .js (geração de código)
+    "jsx": "react-jsx" // Usa JSX com React
+  },
+  "include": ["src", "webpack.config.js"], // Inclui o diretório 'src'
+  "exclude": ["node_modules", "**/*.spec.ts"] // Exclui node_modules e arquivos de teste
+}
